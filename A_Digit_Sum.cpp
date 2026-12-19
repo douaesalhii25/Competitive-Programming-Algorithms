@@ -1,4 +1,4 @@
-// Douae Salhi - 202338060032
+// Douae Salhi
 // Problem A: Digit Sum Computation
 // Time O(max(|x|,|y|)), extra space O(1) beyond the input strings.
 #include <iostream>

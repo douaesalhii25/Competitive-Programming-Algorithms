@@ -1,4 +1,4 @@
-// Douae Salhi - 202338060032
+// Douae Salhi
 // Problem C: Nail Board Game
 // Time O(n^2 * alpha(n)), memory O(n).
 #include <algorithm>

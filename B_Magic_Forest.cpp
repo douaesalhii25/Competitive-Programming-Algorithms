@@ -1,4 +1,4 @@
-// Douae Salhi - 202338060032
+// Douae Salhi
 // Problem B: Magic Forest
 // Time O(n*m), memory O(m). All energies and path sums use 64 bits.
 #include <algorithm>

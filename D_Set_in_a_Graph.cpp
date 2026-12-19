@@ -1,4 +1,4 @@
-// Douae Salhi - 202338060032
+// Douae Salhi
 // Problem D: Set in a Graph
 // SCC condensation + layered maximum-weight closure via minimum cut.
 // Reachability reduction: O((n+m) + E log E + E*n/64) worst-case.
